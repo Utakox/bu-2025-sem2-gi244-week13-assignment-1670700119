@@ -31,7 +31,7 @@ public class SpawnManager : MonoBehaviour
         {
             obstacle.transform.position = spawnPoint.position;
             // ใช้ rotation เดิมของ prefab นั้นๆ
-            obstacle.transform.rotation = obstacle.transform.rotation;
+            obstacle.transform.rotation = Quaternion.identity;
         }
     }
 }
